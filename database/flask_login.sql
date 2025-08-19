@@ -39,7 +39,9 @@ CREATE TABLE `user` (
 --
 
 INSERT INTO `user` (`id`, `username`, `password`, `fullname`) VALUES
-(1, 'OGARCIA', 'pbkdf2:sha256:260000$fiRyeVmApEki8uvm$40d93cdea3f941010f3eedfafd228db15c41810ce625a691ff8cb2491300b010', 'Oscar Garcia');
+(1, 'FERNANDO', '123456', 'Fernando Quinapallo');
+
+UPDATE user SET password = '123456' WHERE username = 'FERNANDO';
 
 --
 -- Índices para tablas volcadas
